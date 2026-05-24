@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Executable wrapper for the utcnow command."""
+
+from utcnow import main
+
+
+if __name__ == "__main__":
+    # Delegates all argument parsing and output behavior to the tested module
+    # entry point so the wrapper has no separate command semantics.
+    raise SystemExit(main())
